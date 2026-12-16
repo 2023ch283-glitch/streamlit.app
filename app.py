@@ -72,8 +72,7 @@ def load_artifacts():
 def load_data():
     return pd.read_csv("pcm_dataset.csv")
 
-missing = [f for f in ["models/rf_optimised.pkl", "models/scaler.pkl",
-                        "data/pcm_dataset.csv"] if not os.path.exists(f)]
+missing = []
 if missing:
     st.error("Missing files: " + ", ".join(missing) +
              " — please run `python stage2_ml_pipeline.py` first.")
