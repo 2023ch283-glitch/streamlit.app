@@ -2,5 +2,5 @@ streamlit
 matplotlib
 numpy
 pandas
-scikit-learn
 joblib
+scikit-learn==1.9.0
