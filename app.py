@@ -70,7 +70,7 @@ def load_artifacts():
 
 @st.cache_data(show_spinner="Loading dataset...")
 def load_data():
-    return pd.read_csv("data/pcm_dataset.csv")
+    return pd.read_csv("pcm_dataset.csv")
 
 missing = [f for f in ["models/rf_optimised.pkl", "models/scaler.pkl",
                         "data/pcm_dataset.csv"] if not os.path.exists(f)]
