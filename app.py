@@ -64,8 +64,8 @@ TARGETS = ["Charging_Time_min", "Discharging_Time_min"]
 # ─────────────────────────────────────────────────────────────────────────────
 @st.cache_resource(show_spinner="Loading trained model...")
 def load_artifacts():
-    m = joblib.load("models/rf_optimised.pkl")
-    s = joblib.load("models/scaler.pkl")
+    m = joblib.load("rf_optimised.pkl")
+    s = joblib.load("scaler.pkl")
     return m, s
 
 @st.cache_data(show_spinner="Loading dataset...")
